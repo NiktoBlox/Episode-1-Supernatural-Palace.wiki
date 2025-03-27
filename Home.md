@@ -1,1 +1,1 @@
-Welcome to the Episode-1-Supernatural-Palace wiki!
+歡迎您使用《第一集-超自然之殿》Wiki
