@@ -1,0 +1,1 @@
+# [返回至導航列表](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki/Home-%E2%80%90-%E6%AD%A1%E8%BF%8E%E6%82%A8%E4%BD%BF%E7%94%A8%E3%80%8A%E7%AC%AC%E4%B8%80%E9%9B%86%E2%80%90%E8%B6%85%E8%87%AA%E7%84%B6%E4%B9%8B%E6%AE%BF%E3%80%8BWiki)
