@@ -1,3 +1,1 @@
-## [:large_blue_circle:返回至導航列表](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki) | [:red_circle:返回至主畫面](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/tree/main) | [:cyclone:第二集-廢棄的醫院](https://github.com/NiktoBlox/Episode-2-Abandoned-Hospital)
-
-
+## [:large_blue_circle:返回至導航列表](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki) | [:red_circle:返回至主畫面](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/tree/main) | [:cyclone:第二集-廢棄的醫院](https://github.com/NiktoBlox/Episode-2-Abandoned-Hospital) | [:open_book:第二集-廢棄的醫院 探險百科](https://github.com/NiktoBlox/Episode-2-Abandoned-Hospital/wiki)
