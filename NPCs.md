@@ -1,2 +1,58 @@
-## 黑影
-* 
+## 《黑影人》
+![image](https://github.com/user-attachments/assets/d44cbddb-3cdf-4bb8-87f8-0df55de96d1f)
+* 原名/學名：黑影鬼
+* 發生地點：被遺棄的白色走廊、離奇的房間
+* 攻擊性：恐嚇性
+* 說明：
+
+## 《白臉鬼》
+![image_2025-03-27_10-16-09](https://github.com/user-attachments/assets/92db5479-a1c3-4419-a054-43adfba7705d)
+* 原名/學名：恐怖之森-青鬼
+* 發生地點：明亮的廢棄廁所
+* 攻擊性：恐嚇性
+* 說明：
+
+## 《路過的美國情侶》
+![image](https://github.com/user-attachments/assets/18ea98d3-a571-4d50-b0a9-9edf824a5289)
+* 原名/學名：未知(兩個是美國人)
+* 發生地點：美國
+* 攻擊性：無
+* 說明：
+
+## 《皮佷》
+![image_2025-03-27_10-22-52](https://github.com/user-attachments/assets/f94aa214-3b4f-4429-89f5-65d916094965)
+* 原名/學名：未知,是一個怪物
+* 發生地點：講堂右後房間
+* 攻擊性：恐嚇性
+* 說明：
+
+## 《被吊殺的外國男子》
+![image_2025-03-27_10-25-21](https://github.com/user-attachments/assets/cb947a6b-d36f-4989-a129-e1a27d95c5d5)
+* 原名/學名：未知的古美國人
+* 發生地點：廢棄的豪華房間、被反鎖的房間
+* 攻擊性：恐嚇性
+* 說明：
+
+## 《女孩》
+![image_2025-03-27_10-29-05](https://github.com/user-attachments/assets/08da56bc-193a-4bc6-88d9-8a338415718e)
+
+* 原名/學名：未知的古女孩
+* 發生地點：廢棄明亮的空間
+* 攻擊性：恐嚇性,但有點可愛
+* 說明：
+
+## 《詭異的銅像》
+![image_2025-03-27_10-31-59](https://github.com/user-attachments/assets/f6ffcaa9-5e7b-46bc-93ca-15f7e096cc0a)
+
+* 原名/學名：織田花
+* 發生地點：樓梯走廊的暗處
+* 攻擊性：恐嚇性
+* 說明：
+
+## 《大孩臉》
+![image_2025-03-27_10-36-30](https://github.com/user-attachments/assets/2feb99bb-be68-4f5f-809d-50174e594850)
+
+* 原名/學名：未知,一個只有臉的孩子
+* 發生地點：危險的橋
+* 攻擊性：恐嚇性,且是一直看著你
+* 說明：
