@@ -1,1 +1,1 @@
-# [返回至導航列表](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki) | [返回至主畫面](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/tree/main)
+# [:large_blue_circle:返回至導航列表](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki) | [:red_circle:返回至主畫面](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/tree/main)
