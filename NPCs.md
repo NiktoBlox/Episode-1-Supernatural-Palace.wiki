@@ -1,3 +1,4 @@
+[:large_blue_circle:返回至導航列表](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki)
 ## 《黑影人》
 ![image](https://github.com/user-attachments/assets/d44cbddb-3cdf-4bb8-87f8-0df55de96d1f)
 * 原名/學名：黑影鬼
