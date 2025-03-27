@@ -1,5 +1,5 @@
-
-# 導航列表
+#歡迎您使用《第一集-超自然之殿》Wiki
+## 導航列表
 
 
 [![Map](https://github.com/user-attachments/assets/dbcb6562-4203-4366-a806-918c6b938447)](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki/%E5%A0%B4%E6%99%AF)
