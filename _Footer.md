@@ -1,2 +1,2 @@
-## 返回至：[:large_blue_circle:導航列表](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki) | [:green_circle:遊戲資料](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/tree/main) | [:red_circle:超自然探險系列](https://github.com/NiktoBlox/Supernatural-Exploration-Series)
+## 返回至：[:large_blue_circle:導航列表](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace/wiki) | [:green_circle:遊戲資料](https://github.com/NiktoBlox/Episode-1-Supernatural-Palace) | [:red_circle:超自然探險系列](https://github.com/NiktoBlox/Supernatural-Exploration-Series)
 ## 第二集-廢棄的醫院：[:green_circle:遊戲資料](https://github.com/NiktoBlox/Episode-2-Abandoned-Hospital) | [:open_book:探險百科](https://github.com/NiktoBlox/Episode-2-Abandoned-Hospital/wiki)
